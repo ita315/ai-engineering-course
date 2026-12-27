@@ -1,0 +1,4 @@
+openai
+pydantic
+transformers>=4.44
+torch
